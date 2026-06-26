@@ -1,0 +1,53 @@
+<!--three ways of writing CSS plus background styling properties.-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company banner page</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .mission {
+        text-align: center;
+        font-family: zalgo;
+        padding: 10px;
+        border-radius: 10px;
+        background-color: aqua;
+        width: 550px;
+        position: 100% 70%;
+        opacity: 0.8;
+        margin: 40px auto;
+      }
+      .mission h1 {
+        color: #333;
+      }
+      .mission p {
+        color: #666;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!--logo-->
+      <img src="images/logo.png" alt="Microsoft logo" width="150" />
+
+      <!--Inline css-->
+      <h1 style="color: #016bbd; font-size: 50px; text-align: center">
+        Welcome To <span style="color: #00a3ee">Microsoft</span>
+      </h1>
+      <!--Inline css-->
+      <p style="color: #333; font-size: 20px; text-align: center">
+        We provide innovative software and cloud solutions for businesses.
+      </p>
+      <!--Internal css-->
+      <div class="mission">
+        <h2>Our Mission</h2>
+        <p>
+          To empower every person and every organization on the planet to
+          achieve more.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
